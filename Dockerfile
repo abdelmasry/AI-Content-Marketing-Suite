@@ -9,7 +9,7 @@ COPY frontend/package.json frontend/package-lock.json ./frontend/
 COPY backend/package.json backend/package-lock.json ./backend/
 
 # Install frontend dependencies and build frontend
-RUN cd frontend && npm ci
+RUN cd frontend && npm install
 COPY frontend ./frontend
 RUN cd frontend && npm run build
 

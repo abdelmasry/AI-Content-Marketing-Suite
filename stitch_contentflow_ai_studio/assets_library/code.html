@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Assets Library | Alys AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container": "#e8eeff",
+                        "surface-container-high": "#dfe8ff",
+                        "outline": "#76777d",
+                        "tertiary-container": "#25005a",
+                        "on-surface": "#111c2d",
+                        "surface-container-low": "#f0f3ff",
+                        "on-secondary-fixed": "#0f0069",
+                        "secondary": "#4b41e1",
+                        "on-secondary-fixed-variant": "#3323cc",
+                        "surface-container-highest": "#d9e3fb",
+                        "on-tertiary-fixed": "#25005a",
+                        "on-primary-fixed-variant": "#3f4759",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#d0daf2",
+                        "secondary-fixed": "#e2dfff",
+                        "on-primary-fixed": "#141b2c",
+                        "primary-fixed-dim": "#bfc6dc",
+                        "background": "#f9f9ff",
+                        "surface-tint": "#565e71",
+                        "on-surface-variant": "#45474c",
+                        "inverse-on-surface": "#ecf0ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-container": "#fffbff",
+                        "surface-variant": "#d9e3fb",
+                        "primary-container": "#141b2c",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#9863ff",
+                        "on-primary-container": "#7c8498",
+                        "surface-bright": "#f9f9ff",
+                        "on-tertiary-fixed-variant": "#5a00c6",
+                        "primary-fixed": "#dbe2f9",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#645efb",
+                        "inverse-primary": "#bfc6dc",
+                        "on-background": "#111c2d",
+                        "error": "#ba1a1a",
+                        "secondary-fixed-dim": "#c3c0ff",
+                        "tertiary-fixed": "#eaddff",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#273143",
+                        "tertiary": "#000000",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#c6c6cd",
+                        "surface": "#f9f9ff",
+                        "primary": "#000000",
+                        "tertiary-fixed-dim": "#d2bbff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xs": "8px",
+                        "gutter": "24px",
+                        "sm": "16px",
+                        "md": "24px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "32px",
+                        "lg": "32px",
+                        "xl": "48px",
+                        "base": "4px"
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background min-h-screen">
+<!-- TopNavBar -->
+<header class="bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-md border-b border-outline-variant/30 dark:border-outline/20 shadow-sm dark:shadow-none fixed top-0 w-full z-40 flex justify-between items-center px-md h-16">
+<div class="flex items-center gap-md">
+<span class="font-headline-sm text-headline-sm font-bold text-primary dark:text-primary-fixed">Alys AI</span>
+<div class="hidden md:flex items-center bg-surface-container-low rounded-xl px-sm py-xs border border-outline-variant/20">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] mr-xs">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-label-md font-label-md w-64 placeholder-on-surface-variant/50" placeholder="Search your assets..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-sm">
+<button class="hidden md:block bg-secondary text-on-secondary px-md py-xs rounded-full font-label-md text-label-md hover:bg-secondary-container transition-colors active:scale-95 duration-150">Upgrade</button>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer active:scale-95 duration-150">notifications</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer active:scale-95 duration-150">help</span>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-outline-variant/30">
+<img alt="User profile photo" data-alt="A professional studio headshot of a middle-aged creative director with a minimalist aesthetic. The background is a clean, soft-gray gradient that matches a high-end corporate UI. The lighting is soft and directional, highlighting facial features with clarity and professionalism. The overall mood is intelligent, calm, and dependable, fitting a premium SaaS application interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSIq2HCAZM2iRK1oUompPQkO100GQyv-SWp20_iH3BrW2SbgkfrO0_TvyGA650yE-yMZZMf2fFMtMAX5zwwEVw-xfGAH7k_DN-WboUcADg1CDg5UyBKcNEwtL4yLhHGmrocIKsZjEq9c1TqLJahQzYgAye3PqDMgfG6Lxqei2ikvrG4JAA37in49mUsHvvOwf3duBBVN5igeIFc16Sr4uROa8cY-6VatBRkw0YNTrBfqKmthXhMFy5CGyBB9DaGoe7tMsX5Crpwp4a"/>
+</div>
+</div>
+</header>
+<div class="flex pt-16 h-full min-h-screen">
+<!-- SideNavBar -->
+<aside class="hidden md:flex flex-col gap-xs p-md h-screen w-64 fixed left-0 top-16 bg-surface-container-lowest dark:bg-surface-container-low border-r border-outline-variant/30 dark:border-outline/20">
+<div class="flex items-center gap-xs mb-lg">
+<div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined" data-weight="fill">Martini</span>
+</div>
+<div>
+<p class="font-headline-sm text-headline-sm font-black text-secondary dark:text-secondary-fixed leading-tight">Marketing Suite</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Enterprise Plan</p>
+</div>
+</div>
+<nav class="flex-1 space-y-base">
+<div class="flex items-center gap-sm px-sm py-xs text-on-surface-variant dark:text-on-primary-fixed-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-xl cursor-pointer group hover:translate-x-1 transition-all duration-200">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-md text-label-md">Dashboard</span>
+</div>
+<div class="flex items-center gap-sm px-sm py-xs text-on-surface-variant dark:text-on-primary-fixed-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-xl cursor-pointer group hover:translate-x-1 transition-all duration-200">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-label-md text-label-md">Generator</span>
+</div>
+<div class="flex items-center gap-sm px-sm py-xs text-on-surface-variant dark:text-on-primary-fixed-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-xl cursor-pointer group hover:translate-x-1 transition-all duration-200">
+<span class="material-symbols-outlined">auto_fix_high</span>
+<span class="font-label-md text-label-md">Improver</span>
+</div>
+<div class="flex items-center gap-sm px-sm py-xs bg-secondary-container text-on-secondary-container dark:bg-secondary dark:text-on-secondary rounded-xl font-bold cursor-pointer group hover:translate-x-1 transition-all duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">folder_open</span>
+<span class="font-label-md text-label-md">Assets</span>
+</div>
+<div class="flex items-center gap-sm px-sm py-xs text-on-surface-variant dark:text-on-primary-fixed-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-xl cursor-pointer group hover:translate-x-1 transition-all duration-200">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-md text-label-md">Settings</span>
+</div>
+</nav>
+<button class="mt-lg w-full bg-primary text-on-primary py-sm rounded-xl font-label-md text-label-md flex items-center justify-center gap-xs hover:shadow-lg active:scale-95 transition-all">
+<span class="material-symbols-outlined">add_circle</span>
+                New Campaign
+            </button>
+<div class="mt-xl pt-md border-t border-outline-variant/30 space-y-base">
+<div class="flex items-center gap-sm px-sm py-xs text-on-surface-variant hover:bg-surface-container-high rounded-xl cursor-pointer transition-all duration-200">
+<span class="material-symbols-outlined">help</span>
+<span class="font-label-md text-label-md">Help Center</span>
+</div>
+<div class="flex items-center gap-sm px-sm py-xs text-on-surface-variant hover:bg-surface-container-high rounded-xl cursor-pointer transition-all duration-200">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-label-md text-label-md">Log Out</span>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 md:ml-64 p-md md:p-xl transition-all duration-300">
+<header class="mb-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-md">
+<div>
+<h1 class="font-display-lg text-[32px] md:text-[48px] font-bold text-on-surface leading-tight">Assets Library</h1>
+<p class="text-on-surface-variant font-body-md text-body-md mt-xs">Manage and organize your AI-generated marketing content.</p>
+</div>
+<div class="flex items-center gap-xs">
+<div class="flex items-center bg-surface-container-lowest border border-outline-variant/50 rounded-lg p-base">
+<button class="bg-surface-container-high text-on-surface px-sm py-xs rounded font-label-sm text-label-sm">Grid</button>
+<button class="text-on-surface-variant px-sm py-xs rounded font-label-sm text-label-sm hover:bg-surface-container transition-colors">List</button>
+</div>
+<button class="flex items-center gap-xs bg-surface-container-lowest border border-outline-variant/50 px-md py-sm rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container transition-all">
+<span class="material-symbols-outlined text-[18px]">filter_list</span>
+                            Filter
+                        </button>
+</div>
+</div>
+<!-- Chips for quick filters -->
+<div class="flex flex-wrap gap-xs mt-lg">
+<span class="px-sm py-xs bg-primary text-on-primary rounded-full font-label-sm text-label-sm cursor-pointer">All Assets</span>
+<span class="px-sm py-xs bg-surface-container-low border border-outline-variant/30 text-on-surface-variant rounded-full font-label-sm text-label-sm hover:bg-surface-container transition-colors cursor-pointer">Blog Posts</span>
+<span class="px-sm py-xs bg-surface-container-low border border-outline-variant/30 text-on-surface-variant rounded-full font-label-sm text-label-sm hover:bg-surface-container transition-colors cursor-pointer">Social Media</span>
+<span class="px-sm py-xs bg-surface-container-low border border-outline-variant/30 text-on-surface-variant rounded-full font-label-sm text-label-sm hover:bg-surface-container transition-colors cursor-pointer">Ad Copies</span>
+<span class="px-sm py-xs bg-surface-container-low border border-outline-variant/30 text-on-surface-variant rounded-full font-label-sm text-label-sm hover:bg-surface-container transition-colors cursor-pointer">Email Campaigns</span>
+</div>
+</header>
+<!-- Assets Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-md">
+<!-- Card 1 -->
+<div class="group bg-surface-container-lowest border border-outline-variant/30 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden">
+<img alt="Tech Blog Post" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A clean and professional flat-lay photograph representing a tech blog environment. It features a modern high-end laptop, a minimalist notebook with a sleek pen, and a small potted succulent on a white desk. The lighting is soft and airy, creating a bright and productive atmosphere that reflects a high-quality AI-generated blog post about technology trends. The color scheme is neutral with soft blue and green accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPzEmgnDdHKBpBUpcF0e8NgLADE0OAprS6WlnE51AelLsrhOQEMPXiVRjpFrxN18YCrqHdczanPtBI2MB5ptiWJVZoPe0-wGmxILUNJaxrs6vceQtQ-ZqSuE22z6eQoDEQxEvIXE8PkucPR_8LOY2QX2xwXkh6VjNeillEbnvyovnl_8_cG2rL97IkTy5zlNXqMD-TSwD_TnyIYVSvW03blGzN4OVC-J2GwULrIDnmoYoFsg6qVPYGTye3FMjH7MZtsfIKuCPwn9R8"/>
+<div class="absolute top-sm left-sm">
+<span class="bg-primary/90 backdrop-blur-md text-on-primary px-xs py-base rounded font-label-sm text-[10px] uppercase tracking-wider">Blog Post</span>
+</div>
+</div>
+<div class="p-sm flex-1 flex flex-col">
+<div class="mb-sm">
+<h3 class="font-label-md text-label-md font-bold text-on-surface mb-xs line-clamp-1">The Future of Generative AI in SaaS</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 italic">"AI is not just a tool; it's the new operating system for creative workflows..."</p>
+</div>
+<div class="mt-auto pt-sm border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant/60">2 hours ago</span>
+<div class="flex items-center gap-xs">
+<button class="p-xs text-on-surface-variant hover:text-secondary hover:bg-secondary-fixed transition-colors rounded" title="Copy Content">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+<button class="p-xs text-on-surface-variant hover:text-secondary hover:bg-secondary-fixed transition-colors rounded" title="Download Image">
+<span class="material-symbols-outlined text-[18px]">download</span>
+</button>
+<button class="p-xs text-on-surface-variant hover:text-error hover:bg-error-container transition-colors rounded" title="Delete">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group bg-surface-container-lowest border border-outline-variant/30 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden">
+<img alt="Instagram Campaign" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A vibrant and energetic 3D digital illustration of various social media icons like Instagram and LinkedIn symbols floating in a dynamic, swirling violet and indigo cloud. The scene is illuminated by neon-like glows, creating a modern, AI-generated aesthetic that signifies high engagement social media marketing. The style is clean, corporate-modern, and highly professional with a focus on depth and visual movement." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD20ALnTgcye3-A1TQHDiaUo7OjvnmTzpIzz09hs1vfT8D-NkMLPKInsnQGvOv4sOL2EReQK4a_tdk7f1TVVqs9RMqAZLJdstOw8d_56ttWBRex8mtIQYxbtFBLwV6M7Jeauhb9JRjz-Nd3ISb_6nhSUjPX2EGRpo5htA8k0-INXmpDhVNYD2zOChOnKvp8-GHNGEz-O1LNMK_7eh5OxqCo_8QgflZmzspLcLDaSFDIgvT4Ha2EBQrsU3y3aUbqiqS8izWx-yPwrfP6"/>
+<div class="absolute top-sm left-sm">
+<span class="bg-secondary/90 backdrop-blur-md text-on-secondary px-xs py-base rounded font-label-sm text-[10px] uppercase tracking-wider">Social Media</span>
+</div>
+</div>
+<div class="p-sm flex-1 flex flex-col">
+<div class="mb-sm">
+<h3 class="font-label-md text-label-md font-bold text-on-surface mb-xs line-clamp-1">Q3 Product Launch Promo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 italic">"Get ready for a revolution. Our biggest update yet arrives this Thursday..."</p>
+</div>
+<div class="mt-auto pt-sm border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant/60">5 hours ago</span>
+<div class="flex items-center gap-xs">
+<button class="p-xs text-on-surface-variant hover:text-secondary hover:bg-secondary-fixed transition-colors rounded">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+<button class="p-xs text-on-surface-variant hover:text-secondary hover:bg-secondary-fixed transition-colors rounded">
+<span class="material-symbols-outlined text-[18px]">download</span>
+</button>
+<button class="p-xs text-on-surface-variant hover:text-error hover:bg-error-container transition-colors rounded">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group bg-surface-container-lowest border border-outline-variant/30 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden">
+<img alt="Brand Assets" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A professional branding mock-up showing a clean business card and a letterhead on a textured navy-blue paper background. The layout is perfectly symmetrical, using precise lines and sophisticated typography. The lighting is soft studio lighting, creating a high-end, dependable, and authoritative feel. The color palette is dominated by deep blues and crisp whites, echoing a corporate modern design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVgb6jVlxnB-lIXjHq8DnmleaGA1RdZ4A-BRt2ogCsf7e5PcG0WDAWE4Zn8U685Az1Im7zTfGvX_Eqd2yxqF8hZI7da7CTdOU7msrVLQy6HaBhfAEmDHX5w3QCgwg2AktrTX7ptL5paC8YlHPDQIpLbwoyVBnoXzX1VkbgaLGBzPHL6t-9zruPEmWcx4oEO4g5tRKmbHVnSyKJHOQ4Y4OuFAPRAYeL3HtlZtUpn2_u550DHOlgYWCdX0LQRBNKj4s4zl1auBsE29-9"/>
+<div class="absolute top-sm left-sm">
+<span class="bg-tertiary-fixed-dim text-on-tertiary-fixed px-xs py-base rounded font-label-sm text-[10px] uppercase tracking-wider">Ad Copy</span>
+</div>
+</div>
+<div class="p-sm flex-1 flex flex-col">
+<div class="mb-sm">
+<h3 class="font-label-md text-label-md font-bold text-on-surface mb-xs line-clamp-1">Enterprise Solution Banners</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 italic">"Scale your business with AI that understands your brand voice better than you..."</p>
+</div>
+<div class="mt-auto pt-sm border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant/60">Yesterday</span>
+<div class="flex items-center gap-xs">
+<button class="p-xs text-on-surface-variant hover:text-secondary hover:bg-secondary-fixed transition-colors rounded">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+<button class="p-xs text-on-surface-variant hover:text-secondary hover:bg-secondary-fixed transition-colors rounded">
+<span class="material-symbols-outlined text-[18px]">download</span>
+</button>
+<button class="p-xs text-on-surface-variant hover:text-error hover:bg-error-container transition-colors rounded">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group bg-surface-container-lowest border border-outline-variant/30 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden">
+<img alt="Email Marketing" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A modern, high-contrast digital illustration of a sleek smartphone screen displaying a colorful, well-designed email newsletter. The background features abstract, soft-focus geometric shapes in shades of lavender and indigo. The overall aesthetic is clean, fast, and efficient, symbolizing a successful email marketing campaign driven by intelligent AI content. The lighting is bright and modern, adhering to a light-mode SaaS UI style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDs_ZSPO3oCf_XEiKta7rq0MU21srhrkgFA1eyjKd2SJOf0sXYjrMVJylVeDmj9KKf3sascyGqWliBO2o53wtXQOcPNS2e4ljECEzjv-pYcXzeFYS-z6DMEgVA3Hg5UNRpK69J0QufFi6kLQU9Tn3CiMfg1lsOEPybIs4aJM2VNuCX8HSvXKII2pWaR-adVyF72prwWmMxxEdetvxDggctYQ6NZLGw3rAkt-DVhbOoZ4xzk4vXSF4uSWu2jU9Uq5avsFsVSMFuJgpHV"/>
+<div class="absolute top-sm left-sm">
+<span class="bg-on-tertiary-container text-white px-xs py-base rounded font-label-sm text-[10px] uppercase tracking-wider">Email</span>
+</div>
+</div>
+<div class="p-sm flex-1 flex flex-col">
+<div class="mb-sm">
+<h3 class="font-label-md text-label-md font-bold text-on-surface mb-xs line-clamp-1">Welcome Series Re-design</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 italic">"Welcome to the inner circle. Here is how we help you dominate your niche..."</p>
+</div>
+<div class="mt-auto pt-sm border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant/60">Aug 14, 2023</span>
+<div class="flex items-center gap-xs">
+<button class="p-xs text-on-surface-variant hover:text-secondary hover:bg-secondary-fixed transition-colors rounded">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+<button class="p-xs text-on-surface-variant hover:text-secondary hover:bg-secondary-fixed transition-colors rounded">
+<span class="material-symbols-outlined text-[18px]">download</span>
+</button>
+<button class="p-xs text-on-surface-variant hover:text-error hover:bg-error-container transition-colors rounded">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Repeat some cards for high density visual -->
+<div class="group bg-surface-container-lowest border border-outline-variant/30 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden">
+<img alt="Meeting Analytics" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A sophisticated digital workspace scene featuring multiple screens displaying complex data visualizations and marketing analytics charts. The setting is a bright, modern corporate office with a minimalist glass desk. The lighting is natural and diffuse, highlighting the precise details of the graphs. The color palette uses professional blues, greens, and grays, representing a data-driven AI asset focused on performance reporting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7FqvL0akuJ_A4oI-hOoLVXEwv_tgx5z43XU5Ugq3apJw7kKl6zZFBD9NiA4WekFGckFJYj3feu9WesxPoFFlU7S-LEHBeVTyWi2Z5oVVsubLzLjTa3kbVEzn8uf2-jHh-LM24HcYSGi93--FEZA1DZSF96jtGDhqUP8bziEaTLWNiHN-1We8rglYU9rBqnpCqckRqSGL_07wDxS3-DJzjAe_9S67gcLaBEr2f74fHmZQtq3xRadKl9JjvOPmFghfJ10srYm6nodjn"/>
+<div class="absolute top-sm left-sm">
+<span class="bg-primary/90 backdrop-blur-md text-on-primary px-xs py-base rounded font-label-sm text-[10px] uppercase tracking-wider">Report</span>
+</div>
+</div>
+<div class="p-sm flex-1 flex flex-col">
+<div class="mb-sm">
+<h3 class="font-label-md text-label-md font-bold text-on-surface mb-xs line-clamp-1">Monthly Growth Narrative</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 italic">"Total organic traffic increased by 42% following the implementation of..."</p>
+</div>
+<div class="mt-auto pt-sm border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant/60">Aug 12, 2023</span>
+<div class="flex items-center gap-xs">
+<button class="p-xs text-on-surface-variant hover:text-secondary hover:bg-secondary-fixed transition-colors rounded">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+<button class="p-xs text-on-surface-variant hover:text-secondary hover:bg-secondary-fixed transition-colors rounded">
+<span class="material-symbols-outlined text-[18px]">download</span>
+</button>
+<button class="p-xs text-on-surface-variant hover:text-error hover:bg-error-container transition-colors rounded">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="group bg-surface-container-lowest border border-outline-variant/30 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden">
+<img alt="Finance Copy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A sharp and crisp macro photograph of financial data displayed on a high-resolution tablet screen, set against a dark wood background. The charts are colorful but professional, using a refined palette of emerald and navy. The image conveys precision and high-value intelligence, suitable for an AI-generated investment newsletter or financial blog post. The lighting is focused and clean, emphasizing professionalism and accuracy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuANmEMDYKRdXZlcM611WYvMqRkU3w4oGAfimsaa6eguyL26e0ybnveR0JOMx3TfhF00YuUZLwWuyrX8OW780zffAMNR5F_Nrmb8XeiBEW7u5qFP8bMVt3rn9Fp1deN_esJkxAnJWA8yjKAjxWrwxkXGaZ1MrEscA_JiRB48F48Uk0TT6fHdN053gqDueKLWwFVUD5KlooqyW2TbyGqSwY5x0b5t_R0ah89R-5VGEyyzfQYD04rFKatJ5-62dLbdEsZcNFlMiESCkz8I"/>
+<div class="absolute top-sm left-sm">
+<span class="bg-secondary/90 backdrop-blur-md text-on-secondary px-xs py-base rounded font-label-sm text-[10px] uppercase tracking-wider">News Letter</span>
+</div>
+</div>
+<div class="p-sm flex-1 flex flex-col">
+<div class="mb-sm">
+<h3 class="font-label-md text-label-md font-bold text-on-surface mb-xs line-clamp-1">Market Sentiment Weekly</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 italic">"Volatility is the new normal. Here is how top performers are hedging their..."</p>
+</div>
+<div class="mt-auto pt-sm border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant/60">Aug 10, 2023</span>
+<div class="flex items-center gap-xs">
+<button class="p-xs text-on-surface-variant hover:text-secondary hover:bg-secondary-fixed transition-colors rounded">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+<button class="p-xs text-on-surface-variant hover:text-secondary hover:bg-secondary-fixed transition-colors rounded">
+<span class="material-symbols-outlined text-[18px]">download</span>
+</button>
+<button class="p-xs text-on-surface-variant hover:text-error hover:bg-error-container transition-colors rounded">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="group bg-surface-container-lowest border border-outline-variant/30 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden">
+<img alt="Team Collab" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A high-quality, professional photograph of a diverse team of marketing experts working together in a sun-drenched, open-plan office. The setting is modern and minimalist with clean white furniture and floor-to-ceiling windows. The focus is on their collaborative energy, with soft, natural lighting creating a positive and dependable mood. The image reflects an AI-generated piece of content about team culture and innovation in the digital age." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBm2Y3yAD7Ymcp9scaP-t8teLsnCpIYP-kC2jHabDa7_ntlpE62m3rMEtanpKE6IoLQZ7HgHdrzboDBBUKDjlhmECgEWMey0Yp6uQj_ffjYw3NTQFOwYjhTKdz3plR-h-7NleV4b4bL8Sagw0QFeujDjbcKvWPwEgc7zapsKMX1eJpBPqJrvTaSSMhFDhZ4uCOQHN9y98avLhhi2rRcDepn2l59tML_c1Xpr0Z4l7T7JDn0GlANW-s9q0-CpfF4OoOCz-9vXaWA7aor"/>
+<div class="absolute top-sm left-sm">
+<span class="bg-on-tertiary-container text-white px-xs py-base rounded font-label-sm text-[10px] uppercase tracking-wider">Social Media</span>
+</div>
+</div>
+<div class="p-sm flex-1 flex flex-col">
+<div class="mb-sm">
+<h3 class="font-label-md text-label-md font-bold text-on-surface mb-xs line-clamp-1">Behind the Scenes: Culture</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 italic">"Innovation isn't found in code, it's found in the coffee chats and..."</p>
+</div>
+<div class="mt-auto pt-sm border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant/60">Aug 08, 2023</span>
+<div class="flex items-center gap-xs">
+<button class="p-xs text-on-surface-variant hover:text-secondary hover:bg-secondary-fixed transition-colors rounded">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+<button class="p-xs text-on-surface-variant hover:text-secondary hover:bg-secondary-fixed transition-colors rounded">
+<span class="material-symbols-outlined text-[18px]">download</span>
+</button>
+<button class="p-xs text-on-surface-variant hover:text-error hover:bg-error-container transition-colors rounded">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Final Card for Pagination context -->
+<div class="group bg-surface-container-lowest border border-outline-variant/30 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+<div class="relative h-48 w-full overflow-hidden">
+<img alt="Education Content" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A professional group study setting featuring young professionals collaborating over digital tablets and sleek laptops. The background is a modern library or co-working space with a minimalist, high-end feel. The lighting is warm yet bright, emphasizing a focus on education and knowledge sharing. The color scheme is a sophisticated blend of wood tones and corporate blues, creating an authoritative yet inviting visual for AI-generated educational content." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRFd7oBvM0-Rvccr_gEsppFRDbntcy-F99UKZ_6o9v3epyZC8cWy6mdVBnanVOzBgwgAHM2lgjoY9Ja51NDOzzSw6wCDz0samAv2_ndQlH1FBIUodWZgQJGisWsHQOlcdBYl0e4xCPDFxBmj-ReW03IzCRM9R7SqWlbNyZyt-z6Aag7xAEFipXVJG47QZ-29Ht9SsXtjw9-TOuBuAzDNPag8Q7pzphsVfSOpBkjHiVbOk7-naKw02CgJsm8o6vPoOUXAdB81H_QMnj"/>
+<div class="absolute top-sm left-sm">
+<span class="bg-primary/90 backdrop-blur-md text-on-primary px-xs py-base rounded font-label-sm text-[10px] uppercase tracking-wider">Guide</span>
+</div>
+</div>
+<div class="p-sm flex-1 flex flex-col">
+<div class="mb-sm">
+<h3 class="font-label-md text-label-md font-bold text-on-surface mb-xs line-clamp-1">SEO Quickstart for Startups</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 italic">"Stop chasing keywords and start building authority with these five steps..."</p>
+</div>
+<div class="mt-auto pt-sm border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant/60">Aug 05, 2023</span>
+<div class="flex items-center gap-xs">
+<button class="p-xs text-on-surface-variant hover:text-secondary hover:bg-secondary-fixed transition-colors rounded">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+<button class="p-xs text-on-surface-variant hover:text-secondary hover:bg-secondary-fixed transition-colors rounded">
+<span class="material-symbols-outlined text-[18px]">download</span>
+</button>
+<button class="p-xs text-on-surface-variant hover:text-error hover:bg-error-container transition-colors rounded">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<footer class="mt-xl flex items-center justify-between py-md border-t border-outline-variant/30">
+<p class="font-body-sm text-body-sm text-on-surface-variant">Showing <span class="font-bold text-on-surface">1-8</span> of 244 assets</p>
+<div class="flex items-center gap-base">
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-outline-variant/50 text-on-surface-variant hover:bg-surface-container transition-all cursor-pointer">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg bg-primary text-on-primary font-label-md text-label-md">1</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-outline-variant/50 text-on-surface-variant hover:bg-surface-container transition-all">2</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-outline-variant/50 text-on-surface-variant hover:bg-surface-container transition-all">3</button>
+<span class="mx-xs text-on-surface-variant">...</span>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-outline-variant/50 text-on-surface-variant hover:bg-surface-container transition-all">32</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-outline-variant/50 text-on-surface-variant hover:bg-surface-container transition-all cursor-pointer">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</footer>
+</main>
+</div>
+<!-- AI Context Floating Button (Suppressed on Assets per instructions, but kept for structural completeness if it were Dashboard) -->
+<!-- Suppressed -->
+</body></html>

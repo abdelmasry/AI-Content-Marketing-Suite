@@ -1,25 +1,27 @@
 # Multi-stage Dockerfile for full-stack deployment of AI Content Marketing Suite
 
-# Build frontend
-FROM node:20-slim AS frontend-builder
-WORKDIR /app/frontend
-COPY frontend/package.json frontend/package-lock.json ./
-RUN npm ci
-COPY frontend ./
-RUN npm run build
+# Build frontend and backend dependencies in one builder stage
+FROM node:20-slim AS builder
+WORKDIR /app
 
-# Install backend dependencies
-FROM node:20-slim AS backend-deps
-WORKDIR /app/backend
-COPY backend/package.json backend/package-lock.json ./
-RUN npm ci --production
+# Copy package manifests
+COPY frontend/package.json frontend/package-lock.json ./frontend/
+COPY backend/package.json backend/package-lock.json ./backend/
 
-# Final image
+# Install frontend dependencies and build frontend
+RUN cd frontend && npm ci
+COPY frontend ./frontend
+RUN cd frontend && npm run build
+
+# Install backend production dependencies
+RUN cd backend && npm ci --production
+
+# Final runtime image
 FROM node:20-slim AS release
 WORKDIR /app/backend
-COPY --from=backend-deps /app/backend/node_modules ./node_modules
-COPY backend ./
-COPY --from=frontend-builder /app/frontend/dist ./public
+COPY --from=builder /app/backend/node_modules ./node_modules
+COPY --from=builder /app/backend ./
+COPY --from=builder /app/frontend/dist ./public
 
 ENV NODE_ENV=production
 EXPOSE 3001

@@ -1,3 +1,4 @@
+const fs = require('fs');
 const path = require('path');
 const express = require('express');
 const cors = require('cors');
@@ -33,11 +34,14 @@ app.get('/health', (req, res) => {
 });
 
 const publicPath = path.join(__dirname, 'public');
-app.use(express.static(publicPath));
-
-app.get('/{*path}', (req, res) => {
-  res.sendFile(path.join(publicPath, 'index.html'));
-});
+if (fs.existsSync(publicPath)) {
+  app.use(express.static(publicPath));
+  app.get('*', (req, res) => {
+    res.sendFile(path.join(publicPath, 'index.html'));
+  });
+} else {
+  console.warn(`[warn] Static public folder not found: ${publicPath}. Frontend assets are unavailable.`);
+}
 
 app.use((err, req, res, next) => {
   console.error(err.stack);

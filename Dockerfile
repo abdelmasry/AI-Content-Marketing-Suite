@@ -14,6 +14,7 @@ COPY frontend ./frontend
 RUN cd frontend && npm run build
 
 # Install backend production dependencies
+COPY backend ./backend
 RUN cd backend && npm install --production
 
 # Final runtime image

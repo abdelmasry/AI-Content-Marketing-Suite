@@ -1,0 +1,8 @@
+{
+  "name": "ai-content-marketing-suite",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix frontend ci && npm --prefix backend ci && npm --prefix frontend run build && node scripts/prepare-static.mjs",
+    "start": "npm --prefix backend start"
+  }
+}

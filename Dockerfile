@@ -9,7 +9,7 @@ COPY frontend/package.json frontend/package-lock.json ./frontend/
 COPY backend/package.json backend/package-lock.json ./backend/
 
 # Install frontend dependencies and build frontend
-RUN cd frontend && npm install
+RUN cd frontend && npm ci
 COPY frontend ./frontend
 RUN cd frontend && npm run build
 
@@ -22,6 +22,7 @@ WORKDIR /app/backend
 COPY --from=builder /app/backend/node_modules ./node_modules
 COPY --from=builder /app/backend ./
 COPY --from=builder /app/frontend/dist ./public
+RUN test -f ./public/index.html
 
 ENV NODE_ENV=production
 EXPOSE 3001

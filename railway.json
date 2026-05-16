@@ -8,7 +8,6 @@
       "type": "docker",
       "rootDirectory": ".",
       "dockerfilePath": "./Dockerfile",
-      "startCommand": "node server.js",
       "variables": [
         { "key": "HUGGINGFACE_API_KEY", "value": "" },
         { "key": "HF_TEXT_MODEL", "value": "deepseek-ai/DeepSeek-V3.2" },

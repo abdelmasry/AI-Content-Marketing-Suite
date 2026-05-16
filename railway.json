@@ -1,0 +1,20 @@
+{
+  "project": {
+    "name": "AI Content Marketing Suite"
+  },
+  "services": [
+    {
+      "name": "app",
+      "type": "docker",
+      "rootDirectory": ".",
+      "dockerfilePath": "./Dockerfile",
+      "startCommand": "node server.js",
+      "variables": [
+        { "key": "HUGGINGFACE_API_KEY", "value": "" },
+        { "key": "HF_TEXT_MODEL", "value": "deepseek-ai/DeepSeek-V3.2" },
+        { "key": "HF_IMAGE_MODEL", "value": "black-forest-labs/FLUX.1-schnell" },
+        { "key": "PORT", "value": "3001" }
+      ]
+    }
+  ]
+}

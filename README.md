@@ -49,6 +49,23 @@ cd frontend
 npm run dev
 ```
 
+### Docker / Railway Deployment
+This repository includes a root-level `Dockerfile` so you can deploy the full stack as one container.
+
+- Build locally:
+```bash
+docker build -t ai-content-marketing-suite .
+```
+- Run locally:
+```bash
+docker run -p 3001:3001 \ 
+  -e HUGGINGFACE_API_KEY=your_hf_token \ 
+  -e OPENAI_API_KEY=your_openai_key_here \ 
+  --name ai-suite ai-content-marketing-suite
+```
+
+On Railway, enable Docker deployment and Railway will build the image from the repository root.
+
 ## 📡 API Documentation
 
 All endpoints follow the response envelope: `{ success: boolean, data: any, error: string }`

@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import ReactMarkdown from 'react-markdown';
 import { generateContent, generateImage } from '../api';
 import Icon from './ui/Icon';
 
@@ -258,8 +259,51 @@ const Generator = ({ onNavigateImprove }: GeneratorProps) => {
 
             {result && (
               <article className="rounded-xl border border-outline-variant bg-surface-container-lowest p-6 shadow-sm lg:p-8">
-                <div className="whitespace-pre-wrap text-base leading-7 text-on-surface lg:text-lg">
-                  {result.content}
+                <div className="markdown-body text-on-surface">
+                  <ReactMarkdown
+                    components={{
+                      h1: ({ children }) => (
+                        <h1 className="mb-4 text-3xl font-semibold tracking-tight text-on-surface">
+                          {children}
+                        </h1>
+                      ),
+                      h2: ({ children }) => (
+                        <h2 className="mb-3 mt-8 text-2xl font-semibold tracking-tight text-on-surface">
+                          {children}
+                        </h2>
+                      ),
+                      h3: ({ children }) => (
+                        <h3 className="mb-3 mt-6 text-xl font-semibold text-on-surface">{children}</h3>
+                      ),
+                      p: ({ children }) => (
+                        <p className="mb-4 text-base leading-7 text-on-surface lg:text-lg">{children}</p>
+                      ),
+                      ul: ({ children }) => (
+                        <ul className="mb-4 list-disc space-y-2 pl-6 text-base leading-7 text-on-surface lg:text-lg">
+                          {children}
+                        </ul>
+                      ),
+                      ol: ({ children }) => (
+                        <ol className="mb-4 list-decimal space-y-2 pl-6 text-base leading-7 text-on-surface lg:text-lg">
+                          {children}
+                        </ol>
+                      ),
+                      li: ({ children }) => <li>{children}</li>,
+                      strong: ({ children }) => <strong className="font-semibold text-on-surface">{children}</strong>,
+                      blockquote: ({ children }) => (
+                        <blockquote className="mb-4 border-l-4 border-secondary/40 bg-surface-container-low px-4 py-3 italic text-on-surface-variant">
+                          {children}
+                        </blockquote>
+                      ),
+                      code: ({ children, className }) => (
+                        <code className={`rounded bg-surface-container px-1.5 py-0.5 text-sm text-secondary ${className ?? ''}`}>
+                          {children}
+                        </code>
+                      ),
+                    }}
+                  >
+                    {result.content}
+                  </ReactMarkdown>
                 </div>
               </article>
             )}

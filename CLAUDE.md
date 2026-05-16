@@ -151,13 +151,15 @@ NODE_ENV=development
 
 ---
 
+...
 ## Submission Checklist
 
-- [ ] Live app deployed and publicly accessible (stays live 7 days)
+- [x] Live app deployed and publicly accessible (stays live 7 days)
 - [ ] Video walkthrough recorded (5–10 min): text generation flow + image generation flow + Claude Code workflow
-- [ ] GitHub repo public with clean README
+- [x] GitHub repo public with clean README
 - [ ] (Optional) Architecture note — 1 page max
 - [ ] Submitted via the Magna Labs portal before timer expires
+...
 
 ---
 

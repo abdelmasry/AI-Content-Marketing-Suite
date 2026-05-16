@@ -14,7 +14,7 @@ COPY frontend ./frontend
 RUN cd frontend && npm run build
 
 # Install backend production dependencies
-RUN cd backend && npm ci --production
+RUN cd backend && npm install --production
 
 # Final runtime image
 FROM node:20-slim AS release

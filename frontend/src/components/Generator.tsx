@@ -141,7 +141,7 @@ const Generator = ({ onNavigateImprove }: GeneratorProps) => {
           </div>
 
           <div className="flex flex-col gap-xs">
-            <label className="font-label-md text-on-surface-variant">Tone of Voice</label>
+            <label className="font-label-md text-on-surface-variant">Tone</label>
             <select
               name="tone"
               value={formData.tone}

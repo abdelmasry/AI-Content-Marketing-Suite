@@ -1,4 +1,5 @@
 const DEFAULT_TEXT_MODEL = 'deepseek-ai/DeepSeek-V3.2';
+const HF_CHAT_BASE_URL = 'https://router.huggingface.co/v1/chat/completions';
 
 function getHfToken() {
   return (process.env.HUGGINGFACE_API_KEY || process.env.HF_TOKEN || '').trim();
@@ -14,8 +15,7 @@ async function chatHuggingFace(messages, model = getTextModel()) {
     throw new Error('HUGGINGFACE_API_KEY is not set. Add it to backend/.env');
   }
 
-  // Using Hugging Face's OpenAI-compatible chat endpoint
-  const response = await fetch(`https://api-inference.huggingface.co/models/${model}/v1/chat/completions`, {
+  const response = await fetch(HF_CHAT_BASE_URL, {
     method: 'POST',
     headers: {
       'Authorization': `Bearer ${token}`,

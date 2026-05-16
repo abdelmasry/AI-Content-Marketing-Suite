@@ -33,14 +33,28 @@ app.get('/health', (req, res) => {
   res.json({ success: true, message: 'API is healthy' });
 });
 
-const publicPath = path.join(__dirname, 'public');
-if (fs.existsSync(publicPath)) {
-  app.use(express.static(publicPath));
-  app.get('*', (req, res) => {
-    res.sendFile(path.join(publicPath, 'index.html'));
+const staticCandidates = [
+  path.join(__dirname, 'public'),
+  path.join(__dirname, '..', 'frontend', 'dist'),
+];
+
+const staticPath = staticCandidates.find((candidate) => fs.existsSync(path.join(candidate, 'index.html')));
+
+if (staticPath) {
+  console.log(`[info] Serving frontend assets from ${staticPath}`);
+  app.use(express.static(staticPath));
+
+  app.get('/', (req, res) => {
+    res.sendFile(path.join(staticPath, 'index.html'));
+  });
+
+  app.get(/^\/(?!api(?:\/|$)|health$).*/, (req, res) => {
+    res.sendFile(path.join(staticPath, 'index.html'));
   });
 } else {
-  console.warn(`[warn] Static public folder not found: ${publicPath}. Frontend assets are unavailable.`);
+  console.warn(
+    `[warn] Frontend build not found. Checked: ${staticCandidates.join(', ')}. Root URL will not serve the app.`
+  );
 }
 
 app.use((err, req, res, next) => {

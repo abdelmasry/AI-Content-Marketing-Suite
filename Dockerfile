@@ -18,12 +18,12 @@ RUN cd backend && npm install --production
 
 # Final runtime image
 FROM node:20-slim AS release
-WORKDIR /app/backend
-COPY --from=builder /app/backend/node_modules ./node_modules
-COPY --from=builder /app/backend ./
-COPY --from=builder /app/frontend/dist ./public
-RUN test -f ./public/index.html
+WORKDIR /app
+COPY --from=builder /app/backend ./backend
+COPY --from=builder /app/frontend/dist ./backend/public
+RUN test -f ./backend/server.js
+RUN test -f ./backend/public/index.html
 
 ENV NODE_ENV=production
 EXPOSE 3001
-CMD ["node", "server.js"]
+CMD ["node", "backend/server.js"]
